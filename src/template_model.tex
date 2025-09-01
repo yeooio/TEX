@@ -1,0 +1,137 @@
+\documentclass[withoutpreface,bwprint]{cumcmthesis}
+\usepackage{etoolbox}
+\BeforeBeginEnvironment{tabular}{\zihao{-5}}
+
+% 参考文献引用和顺序
+\usepackage[numbers]{natbib}
+\usepackage[framemethod=TikZ]{mdframed}
+\usepackage{url}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\linespread{1.25}
+
+\usepackage{enumitem}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+\setlist[enumerate]{leftmargin=2em}
+
+\usepackage{titlesec}
+\titleformat{\section}{\bfseries\zihao{3}}{\thesection}{1em}{}
+\titleformat{\subsection}{\bfseries\zihao{4}}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\zihao{-4}}{\thesubsubsection}{1em}{}
+
+% 参考文献标题自定义，无横线
+\titleformat{\refname}{\bfseries\zihao{4}}{}{0pt}{}
+
+\makeatletter
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}%
+  {1em}% 段前距离
+  {0.5em}% 段后距离
+  {\normalfont\zihao{-4}\raggedright}}
+\makeatother
+
+% 公式编号设置 - 按章节和子节编号 (格式: 5.1.1)
+\numberwithin{equation}{section}
+\numberwithin{equation}{subsection}
+\renewcommand{\theequation}{\arabic{section}.\arabic{subsection}.\arabic{equation}}
+
+% 论文信息
+\title{论文}
+\tihao{A}
+\baominghao{4321}
+\schoolname{}
+\membera{ }
+\memberb{ }
+\memberc{ }
+\supervisor{ }
+\yearinput{2020}
+\monthinput{08}
+\dayinput{22}
+
+
+% 字体
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+% 摘要内容
+\par\noindent\textbf{关键词：} \TeX；图片；表格；公式
+\end{abstract}
+
+% \setcounter{page}{1}
+
+% 正文部分
+\section{问题重述}
+% 问题重述内容
+回流焊工艺参数对温度曲线有重要影响\cite{bishnuUniformityPointSamples2014}
+\section{问题分析}
+% 问题分析内容
+
+\section{模型假设}
+% 模型假设内容
+
+\section{符号说明}
+% 符号说明内容
+
+\section{模型的建立与求解}
+\subsection{问题一}
+\subsubsection{建模思路}
+% 建模思路内容
+
+\begin{equation}
+  \max Z = \sum_{i} \sum_{j} \sum_{t} \left( Y_{it} \cdot x_{ijt} \cdot P_{it} - C_{it} \cdot x_{ijt} \right),
+  \label{eq:obj1}
+\end{equation}
+
+\subsubsection{模型建立与推导}
+% 模型建立与推导内容
+
+\subsubsection{模型求解与结果分析}
+% 模型求解与结果分析内容
+
+\subsection{问题二}
+\subsubsection{建模思路}
+% 问题二建模思路内容
+
+\subsubsection{模型建立与推导}
+% 问题二模型建立与推导内容
+
+\subsubsection{模型求解与结果分析}
+% 问题二模型求解与结果分析内容
+
+\subsection{问题三}
+\subsubsection{建模思路}
+% 问题三建模思路内容
+
+\subsubsection{模型建立与推导}
+% 问题三模型建立与推导内容
+
+\subsubsection{模型求解与结果分析}
+% 问题三模型求解与结果分析内容
+
+\section{模型分析与验证}
+% 模型分析与验证内容
+
+\section{模型评价与推广}
+% 模型评价与推广内容
+
+% 参考文献
+\bibliographystyle{plain}
+\bibliography{bib/ref}
+
+% 附录
+\begin{appendices}
+\section{文件列表}
+% 文件列表内容
+
+\section{代码}
+% 代码内容
+\end{appendices}
+
+
+
+
+\end{document}
